@@ -603,8 +603,8 @@ BoxCollider2D:
   m_Offset: {x: 0, y: 1.4535464}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0}
-    oldSize: {x: 1.2, y: 3.2}
+    pivot: {x: 0.15789473, y: 0}
+    oldSize: {x: 1.9, y: 3.2}
     newSize: {x: 1, y: 1}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -722,7 +722,7 @@ Transform:
   m_GameObject: {fileID: 1079991652}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -8, y: 0, z: 0}
+  m_LocalPosition: {x: -8, y: -0.46, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -743,7 +743,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Shooter
   fireButton: 1
   fireDirection: {x: 15, y: 0}
-  coolDown: 0.5
+  coolDown: 1
   prefab: {fileID: 1124808805158173705, guid: f8df825fd5bf5dc4a9f40bb6a9f28003, type: 3}
   spawnLocation: {fileID: 954462076}
 --- !u!95 &1079991660
